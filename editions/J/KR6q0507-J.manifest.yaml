@@ -1,0 +1,490 @@
+canonical_identifier: bkk:krp/KR6q0507/J/v1
+canonical_location: https://kanripo.org/bkk/KR6q0507/J/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 草堂耨雲實禪師語錄
+  identifiers:
+    krp: KR6q0507
+    cbeta: J37nB370
+    cbeta_old_id: J37nB370
+    authorityid: CA0005994
+    json_key: JB370
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J37/J37nB370.xml
+    old_id: J37nB370
+  edition:
+    short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0507_000-J.yaml, hash: 'sha256:b1cb767fc5a0bf632e2813c4936a88a97c99eae801bdaa99ed73199702ce6563'}
+  - {seq: 1, filename: KR6q0507_001-J.yaml, hash: 'sha256:1759dc1ac127e91856d502c0fd78c257fa71dca58f9c6e9cee34ba6f85e1fb8f'}
+  - {seq: 2, filename: KR6q0507_002-J.yaml, hash: 'sha256:375f6c85df1c60216e8ba71c0e174d63d7f44941e8433c4178405211b3323cb4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0507_000-J.markers.yaml, hash: 'sha256:ab0f6d3849d41fb94a1639422671058419ec3e03b4b6567e02b7b508da5cda95'}
+  - {seq: 1, role: markers, filename: assets/KR6q0507_001-J.markers.yaml, hash: 'sha256:ac2e36c047d59761bfae22a6def2ff6b2f1a6b4eb325ec6a6b9e6eb2288ec498'}
+  - {seq: 2, role: markers, filename: assets/KR6q0507_002-J.markers.yaml, hash: 'sha256:1758ca7f261e5b6457553c8251e44afd08a1963a6d9907b4f7aa8d6e9d6544a9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0507_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0507_J_000-mulu-2
+    span:
+    - front
+    - 0
+    - 0
+  label: 大燈序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0507_J_000-mulu-3
+    span:
+    - front
+    - 351
+    - 351
+  label: 徹中序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0507_J_000-mulu-4
+    span:
+    - front
+    - 683
+    - 683
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0507_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 6704
+  label: 草堂耨雲實禪師語錄卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0507_J_001-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 住保寧府草堂寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 4826
+  label: 草堂耨雲實禪師語錄卷之二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 示眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-2
+    span:
+    - body
+    - 253
+    - 253
+  label: 機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-3
+    span:
+    - body
+    - 597
+    - 597
+  label: 拈古
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-4
+    span:
+    - body
+    - 1701
+    - 1701
+  label: 頌古
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-5
+    span:
+    - body
+    - 2927
+    - 2927
+  label: 牧牛頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-6
+    span:
+    - body
+    - 2930
+    - 2930
+  label: 未牧
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-7
+    span:
+    - body
+    - 2960
+    - 2960
+  label: 初調
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-8
+    span:
+    - body
+    - 2990
+    - 2990
+  label: 受制
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-9
+    span:
+    - body
+    - 3020
+    - 3020
+  label: 回首
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-10
+    span:
+    - body
+    - 3050
+    - 3050
+  label: 馴伏
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-11
+    span:
+    - body
+    - 3080
+    - 3080
+  label: 無礙
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-12
+    span:
+    - body
+    - 3110
+    - 3110
+  label: 任運
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-13
+    span:
+    - body
+    - 3140
+    - 3140
+  label: 相忘
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-14
+    span:
+    - body
+    - 3170
+    - 3170
+  label: 獨照
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-15
+    span:
+    - body
+    - 3200
+    - 3200
+  label: 雙泯
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-16
+    span:
+    - body
+    - 3230
+    - 3230
+  label: 分燈
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-17
+    span:
+    - body
+    - 3232
+    - 3232
+  label: 揮指德成
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-18
+    span:
+    - body
+    - 3256
+    - 3256
+  label: 佛敏寂訥
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-19
+    span:
+    - body
+    - 3288
+    - 3288
+  label: 載空照滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-20
+    span:
+    - body
+    - 3320
+    - 3320
+  label: 體真思能
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-21
+    span:
+    - body
+    - 3352
+    - 3352
+  label: 穎如宗貴
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-22
+    span:
+    - body
+    - 3384
+    - 3384
+  label: 遐齡海福
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-23
+    span:
+    - body
+    - 3416
+    - 3416
+  label: 無礙祖哲
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-24
+    span:
+    - body
+    - 3448
+    - 3448
+  label: 三賢乾維
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-25
+    span:
+    - body
+    - 3480
+    - 3480
+  label: 三大乾寬
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-26
+    span:
+    - body
+    - 3512
+    - 3512
+  label: 爾聞空宣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-27
+    span:
+    - body
+    - 3544
+    - 3544
+  label: 自明海珀
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-28
+    span:
+    - body
+    - 3576
+    - 3576
+  label: 佛裔空宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-29
+    span:
+    - body
+    - 3608
+    - 3608
+  label: 明幻覺聞
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-30
+    span:
+    - body
+    - 3640
+    - 3640
+  label: 竹菴印善
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-31
+    span:
+    - body
+    - 3674
+    - 3674
+  label: 再生空迪
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-32
+    span:
+    - body
+    - 3708
+    - 3708
+  label: 像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-33
+    span:
+    - body
+    - 3710
+    - 3710
+  label: 初祖
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-34
+    span:
+    - body
+    - 3767
+    - 3767
+  label: 自贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-35
+    span:
+    - body
+    - 3912
+    - 3912
+  label: 法派
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-36
+    span:
+    - body
+    - 3934
+    - 3934
+  label: 四威儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-37
+    span:
+    - body
+    - 4001
+    - 4001
+  label: 行繇
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-38
+    span:
+    - body
+    - 4472
+    - 4472
+  label: 附文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0507_J_002-mulu-39
+    span:
+    - body
+    - 4472
+    - 4472
+  label: 後跋
+  type: mulu
+  level: 1
+hash: sha256:f5c49e87c49ad56eee2d7888f94f9c74e8be4f0eb726b2803ebac6b6c110b3c4
