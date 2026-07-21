@@ -19,11 +19,11 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0507_000-J.yaml, hash: 'sha256:b1cb767fc5a0bf632e2813c4936a88a97c99eae801bdaa99ed73199702ce6563'}
+  - {seq: 0, filename: KR6q0507_000-J.yaml, hash: 'sha256:31558396bc0783ba224ec9f02479de7b9c473aed60417bbb75f5d1f512e82fa9'}
   - {seq: 1, filename: KR6q0507_001-J.yaml, hash: 'sha256:1759dc1ac127e91856d502c0fd78c257fa71dca58f9c6e9cee34ba6f85e1fb8f'}
   - {seq: 2, filename: KR6q0507_002-J.yaml, hash: 'sha256:375f6c85df1c60216e8ba71c0e174d63d7f44941e8433c4178405211b3323cb4'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0507_000-J.markers.yaml, hash: 'sha256:ab0f6d3849d41fb94a1639422671058419ec3e03b4b6567e02b7b508da5cda95'}
+  - {seq: 0, role: markers, filename: assets/KR6q0507_000-J.markers.yaml, hash: 'sha256:bcee889bda3e96be69950773674af9f033dcb69320e365613dd1392ab7b80de6'}
   - {seq: 1, role: markers, filename: assets/KR6q0507_001-J.markers.yaml, hash: 'sha256:ac2e36c047d59761bfae22a6def2ff6b2f1a6b4eb325ec6a6b9e6eb2288ec498'}
   - {seq: 2, role: markers, filename: assets/KR6q0507_002-J.markers.yaml, hash: 'sha256:1758ca7f261e5b6457553c8251e44afd08a1963a6d9907b4f7aa8d6e9d6544a9'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0507_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0507_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 大燈序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0507_J_000-mulu-3
     span:
-    - front
+    - body
     - 351
     - 351
   label: 徹中序
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0507_J_000-mulu-4
     span:
-    - front
+    - body
     - 683
     - 683
   label: 目次
@@ -487,4 +487,4 @@ table_of_contents:
   label: 後跋
   type: mulu
   level: 1
-hash: sha256:f5c49e87c49ad56eee2d7888f94f9c74e8be4f0eb726b2803ebac6b6c110b3c4
+hash: sha256:d18d04f12e97e60072b8d2754cec069e46e4a06c160f7bc3d15ddb94e931e77f
